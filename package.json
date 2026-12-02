@@ -1,0 +1,10 @@
+{
+  "name": "@ricardo-br-it/atlassian-jira-github-sla-escalator",
+  "version": "1.0.0",
+  "description": "Tracks enterprise customer ticket SLAs across Jira and GitHub Issues and escalates breach risks before deadline.",
+  "main": "index.js",
+  "bin": {
+    "atlassian-jira-github-sla-escalator": "./index.js"
+  },
+  "license": "MIT"
+}
